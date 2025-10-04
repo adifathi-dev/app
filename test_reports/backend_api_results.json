@@ -1,0 +1,110 @@
+{
+  "timestamp": "2025-10-04T15:44:09.350059",
+  "total_tests": 16,
+  "passed_tests": 13,
+  "success_rate": 81.25,
+  "test_results": [
+    {
+      "test_name": "API Health Check",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Create Teacher",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Get Single Teacher",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Update Teacher",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Get All Teachers",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Create Individual Attendance",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Create Bulk Attendance",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Get Monthly Attendance Summary",
+      "success": false,
+      "details": "Status: 500 (expected 200)",
+      "response_data": {
+        "raw_response": "Internal Server Error"
+      }
+    },
+    {
+      "test_name": "Create Holiday",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Get All Holidays",
+      "success": false,
+      "details": "Status: 500 (expected 200)",
+      "response_data": {
+        "raw_response": "Internal Server Error"
+      }
+    },
+    {
+      "test_name": "Create/Update School Settings",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    },
+    {
+      "test_name": "Get School Settings",
+      "success": false,
+      "details": "Status: 500 (expected 200)",
+      "response_data": {
+        "raw_response": "Internal Server Error"
+      }
+    },
+    {
+      "test_name": "Get Non-existent Teacher",
+      "success": true,
+      "details": "Status: 404 (expected 404)",
+      "response_data": null
+    },
+    {
+      "test_name": "Create Attendance with Invalid Teacher",
+      "success": true,
+      "details": "Status: 404 (expected 404)",
+      "response_data": null
+    },
+    {
+      "test_name": "Create Teacher with Missing Fields",
+      "success": true,
+      "details": "Status: 422 (expected 422)",
+      "response_data": null
+    },
+    {
+      "test_name": "Delete Test Teacher 25d9fbd7-1943-4c0b-ac6e-c1179fef1f38",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": null
+    }
+  ]
+}
